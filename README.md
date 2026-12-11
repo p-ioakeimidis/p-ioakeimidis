@@ -55,7 +55,7 @@ This project demonstrates state estimation for a differential two-wheel (differe
 ### [Autonomous Navigation- Part 1](https://github.com/p-ioakeimidis/robot-autonomous-navigation)
 This project implements a complete autonomous navigation system for a differential drive mobile robot using ROS1 Noetic. It extends a previously developed EKF-based localization system and adds global and local path planning capabilities using the ROS Navigation Stack.
 ### [Modelling and Simulation of a CoreXY 3D Printer](https://github.com/p-ioakeimidis/3d-printer-modelling)
-This project demonstrates the modelling and the hybrid of a CoreXY 3D printer
+This project demonstrates the modelling and the hybrid simulation of a CoreXY 3D printer
 
 
 ### [Lane Following OpenCV](https://github.com/p-ioakeimidis/lane-following-simulation)
